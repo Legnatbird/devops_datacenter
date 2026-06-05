@@ -43,9 +43,9 @@ case "$so" in
     windows)
         echo "[dc-admin] Sistema detectado: Windows → ejecutando herramienta PowerShell"
         if command -v pwsh &> /dev/null; then
-            exec pwsh -NoProfile -File "$SCRIPT_DIR/powershell/dc-admin.ps1"
+            exec pwsh -NoProfile -ExecutionPolicy Bypass -File "$SCRIPT_DIR/powershell/dc-admin.ps1"
         elif command -v powershell &> /dev/null; then
-            exec powershell -NoProfile -File "$SCRIPT_DIR/powershell/dc-admin.ps1"
+            exec powershell -NoProfile -ExecutionPolicy Bypass -File "$SCRIPT_DIR/powershell/dc-admin.ps1"
         else
             echo "Error: no se encontró PowerShell (pwsh o powershell) en el PATH." >&2
             echo "Instale PowerShell 5.1+ desde https://aka.ms/PSWindows" >&2
