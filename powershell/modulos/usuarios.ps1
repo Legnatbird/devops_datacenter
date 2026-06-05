@@ -1,4 +1,4 @@
-function Mostrar-Usuarios {
+﻿function Mostrar-Usuarios {
     Write-Host ""
     Write-Host "=== USUARIOS Y ÚLTIMO INGRESO ===" -ForegroundColor Green
 

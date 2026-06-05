@@ -1,4 +1,4 @@
-function Mostrar-Discos {
+﻿function Mostrar-Discos {
     Write-Host ""
     Write-Host "=== DISCOS Y FILESYSTEMS CONECTADOS ===" -ForegroundColor Green
 

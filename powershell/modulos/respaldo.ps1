@@ -1,4 +1,4 @@
-function Hacer-Respaldo {
+﻿function Hacer-Respaldo {
     Write-Host ""
     Write-Host "=== RESPALDO DE DIRECTORIO A USB ===" -ForegroundColor Green
 

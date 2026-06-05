@@ -1,4 +1,4 @@
-function Mostrar-Memoria {
+﻿function Mostrar-Memoria {
     Write-Host ""
     Write-Host "=== MEMORIA LIBRE Y SWAP EN USO ===" -ForegroundColor Green
 

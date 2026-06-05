@@ -1,4 +1,4 @@
-function Mostrar-Banner {
+﻿function Mostrar-Banner {
     Clear-Host
     $fecha = Get-Date -Format 'yyyy-MM-dd'
     $hora  = Get-Date -Format 'HH:mm:ss'
